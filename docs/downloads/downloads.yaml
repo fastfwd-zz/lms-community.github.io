@@ -7,76 +7,76 @@ debpi: '[:simple-raspberrypi: Raspberry Pi OS (26 MB)](https://downloads.lms-com
 dev:
   deb:
     desc: ':material-debian: Debian / :material-ubuntu: Ubuntu - i386, x86_64, ARM'
-    name: lyrionmusicserver_9.2.0~1796938570_all.deb
+    name: lyrionmusicserver_9.2.0~1797005878_all.deb
     size: 60 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/lyrionmusicserver_9.2.0~1796938570_all.deb
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/lyrionmusicserver_9.2.0~1797005878_all.deb
   debamd64:
     desc: ':material-debian: Debian / :material-ubuntu: Ubuntu x86_64'
-    name: lyrionmusicserver_9.2.0~1796938570_amd64.deb
+    name: lyrionmusicserver_9.2.0~1797005878_amd64.deb
     size: 20 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/lyrionmusicserver_9.2.0~1796938570_amd64.deb
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/lyrionmusicserver_9.2.0~1797005878_amd64.deb
   debarm:
     desc: ':material-debian: Debian / :material-ubuntu: Ubuntu - ARM'
-    name: lyrionmusicserver_9.2.0~1796938570_arm.deb
+    name: lyrionmusicserver_9.2.0~1797005878_arm.deb
     size: 23 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/lyrionmusicserver_9.2.0~1796938570_arm.deb
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/lyrionmusicserver_9.2.0~1797005878_arm.deb
   debi386: ~
   encore:
     desc: ':material-linux::material-music-box: Musical Fidelity'
-    name: lyrionmusicserver-9.2.0-1796938570-MusicalFidelity.tgz
+    name: lyrionmusicserver-9.2.0-1797005878-MusicalFidelity.tgz
     size: 13 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-1796938570-MusicalFidelity.tgz
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-1797005878-MusicalFidelity.tgz
   mac: ~
   macos:
     desc: ':material-apple: Apple macOS'
-    name: LyrionMusicServer-9.2.0-1796938570.dmg
+    name: LyrionMusicServer-9.2.0-1797005878.dmg
     size: 41 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/LyrionMusicServer-9.2.0-1796938570.dmg
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/LyrionMusicServer-9.2.0-1797005878.dmg
   majorVersion: 9
   minorVersion: 9.2
   nocpan:
     desc: ':material-linux::material-code-braces: Linux/Unix Tarball - No CPAN Libraries'
-    name: lyrionmusicserver-9.2.0-1796938570-noCPAN.tgz
+    name: lyrionmusicserver-9.2.0-1797005878-noCPAN.tgz
     size: 9 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-1796938570-noCPAN.tgz
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-1797005878-noCPAN.tgz
   pcp:
     desc: ':simple-raspberrypi: piCorePlayer - Squashfs'
-    name: lyrionmusicserver-9.2.0-1796938570.tcz
+    name: lyrionmusicserver-9.2.0-1797005878.tcz
     size: 11 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-1796938570.tcz
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-1797005878.tcz
   rpm:
     desc: ':material-redhat: Red Hat / :material-fedora: Fedora / :material-linux: other RPM-based distribution'
-    name: lyrionmusicserver-9.2.0-0.1.1796938570.noarch.rpm
+    name: lyrionmusicserver-9.2.0-0.1.1797005878.noarch.rpm
     size: 56 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-0.1.1796938570.noarch.rpm
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-0.1.1797005878.noarch.rpm
   src:
     desc: ':material-linux::material-code-braces: Linux/Unix Tarball - i386, x86_64, i386 FreeBSD, ARM'
-    name: lyrionmusicserver-9.2.0-1796938570.tgz
+    name: lyrionmusicserver-9.2.0-1797005878.tgz
     size: 116 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-1796938570.tgz
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-1797005878.tgz
   tararm:
     desc: ':material-linux::material-code-braces: ARM Linux Tarball'
-    name: lyrionmusicserver-9.2.0-1796938570-arm-linux.tgz
+    name: lyrionmusicserver-9.2.0-1797005878-arm-linux.tgz
     size: 56 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-1796938570-arm-linux.tgz
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/lyrionmusicserver-9.2.0-1797005878-arm-linux.tgz
   version: 9.2.0
   win: ~
   win64:
     desc: ':material-microsoft-windows: Windows 64-bit'
-    name: LyrionMusicServer-9.2.0-1796938570-win64.exe
+    name: LyrionMusicServer-9.2.0-1797005878-win64.exe
     size: 11 MB
-    timestamp: Thu Dec 10 21:36:10 2026
-    url: https://downloads.lms-community.org/nightly/LyrionMusicServer-9.2.0-1796938570-win64.exe
+    timestamp: Fri Dec 11 16:17:58 2026
+    url: https://downloads.lms-community.org/nightly/LyrionMusicServer-9.2.0-1797005878-win64.exe
 encore: '[:material-linux::material-music-box: Musical Fidelity (17 MB)](https://downloads.lms-community.org/LyrionMusicServer_v9.1.1/lyrionmusicserver-9.1.1-MusicalFidelity.tgz){ .md-button }'
 latest:
   deb:
